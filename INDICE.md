@@ -24,7 +24,6 @@
 - [Art. 21.](art-021.md)
 - [Art. 22.](art-022.md)
 - [Art. 23.](art-023.md)
-- [Art. 24.](art-024.md)
 - [Art. 25.](art-025.md)
 - [Art. 26.](art-026.md)
 - [Art. 27.](art-027.md)
