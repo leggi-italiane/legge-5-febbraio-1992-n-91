@@ -5,6 +5,7 @@
 - [Art. 1.](art-001.md)
 - [Art. 2.](art-002.md)
 - [Art. 3.](art-003.md)
+- [Art. 3-bis.](art-003-bis.md)
 - [Art. 4.](art-004.md)
 - [Art. 5.](art-005.md)
 - [Art. 6.](art-006.md)
